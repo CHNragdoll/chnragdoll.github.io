@@ -1,12 +1,14 @@
 const player=document.querySelector('video'), tabs=document.querySelectorAll('[data-film]')
+const revisions={trailer:'85f9edb3e73f',tour:'8cd3ef41fe69'}
 function show(film,time=0){
+ const version=revisions[film]?'?v='+revisions[film]:''
  for(const tab of tabs)tab.setAttribute('aria-pressed',String(tab.dataset.film===film))
- if(player.getAttribute('src')!==film+'.mp4'){
+ if(player.getAttribute('src')!==film+'.mp4'+version){
    player.poster=film+'.jpg'
    const track=player.querySelector('track')
    if(film==='teaser')track.removeAttribute('src') // Captions are burned in.
-   else track.src=film+'.vtt'
-   player.src=film+'.mp4'
+   else track.src=film+'.vtt'+version
+   player.src=film+'.mp4'+version
  }
  player.setAttribute('aria-label','研习室'+({tour:'完整演示',trailer:'产品短片',teaser:'预告短片'})[film])
  player.currentTime=time
