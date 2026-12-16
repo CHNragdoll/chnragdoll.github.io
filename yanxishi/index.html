@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>研习室 · 考研真题、笔记与复习</title>
+<meta name="description" content="在自己的电脑上做历年真题，核对答案、写批注，用红宝书回查原句，分开复习单词和错题。">
+<link rel="icon" href="book.svg"><link rel="stylesheet" href="site.css">
+</head><body>
+<header><a class="brand" href="./"><img width="34" src="book.svg" alt="">研习室</a>
+<nav><a href="guide.html#guide/start">使用指南</a><a href="#install">本机部署</a><a href="#care">更新与备份</a></nav></header>
+<main>
+<div class="hero"><div class="intro"><small>考研自习工具　/　Docker 版</small>
+<h1>做过的题，<br>接着复习。</h1>
+<p>从一道真题出发，把选项、批注和解题思路放在一起。下次打开研习室，接着上次的进度学。</p>
+<a class="primary" href="#install">查看部署指南　↓</a>　<a href="guide.html#guide/start">使用指南 →</a>
+</div>
+<div id="show"><div class="screen"><video controls playsinline preload="metadata" poster="trailer.jpg" src="trailer.mp4" aria-label="研习室产品短片"><track kind="captions" src="trailer.vtt" srclang="zh" label="中文"></video></div>
+<div class="tabs"><button data-film="trailer" aria-pressed="true">产品短片　01:15</button><button data-film="tour" aria-pressed="false">完整演示　10:59</button><button data-film="teaser" aria-pressed="false">预告短片　01:31</button></div></div></div>
+<section><small>视频导览</small><h2>选一步，直接看演示</h2>
+<div id="steps">
+<button data-time="50.98"><b>01　选卷与作答</b>按科目和年份找卷，切换整卷或逐题，区分首次作答与订正。<em>00:51　↗</em></button>
+<button data-time="158.3"><b>02　高亮与批注</b>选中文字或框选公式，只做高亮，或写下疑问并制成复习卡。<em>02:38　↗</em></button>
+<button data-time="271.86"><b>03　政治笔记</b>按章节阅读，跟着知识图谱定位考点，合上笔记回忆整页。<em>04:32　↗</em></button>
+<button data-time="359.02"><b>04　英语与红宝书</b>对照译文，查单词、听发音，跳回真题查看它在原句中的含义。<em>05:59　↗</em></button>
+<button data-time="445.42"><b>05　分开复习</b>单词单独安排每日额度。错题和笔记按来源筛选，翻面后评分。<em>07:25　↗</em></button>
+<button data-time="591.04"><b>06　回看与导出</b>从收藏夹回到原题，查看笔记和学习记录，再按科目查找资料。<em>09:51　↗</em></button>
+</div><p><a href="guide.html#guide/start">查看完整使用指南　→</a></p></section>
+<section id="install"><small>个人免费使用</small><h2>部署到自己的电脑</h2>
+<p id="availability">正式镜像尚未开放下载。以下为部署预览，暂时无需执行命令。</p>
+<div class="box"><h3>1　准备 Docker</h3>
+<p>支持 Apple 芯片和 x86-64 电脑。使用 Docker Linux 容器和 Compose v2.20 以上版本，Windows 请在 WSL 中操作。至少预留 25 GB，首次安装需连接 Docker Hub 和 GitHub Container Registry。</p>
+<h3>2　校验启动脚本</h3>
+<p>将启动脚本与校验文件保存到同一个目录，打开终端进入该目录，阅读脚本和<a href="LICENSE">英文许可</a>。macOS 使用下方命令，Linux 可用 <code>sha256sum -c study.sha256</code>。</p>
+<pre>shasum -a 256 -c study.sha256</pre>
+<h3>3　安装并注册</h3>
+<p>确认校验成功后运行下面的命令，阅读并接受许可。服务启动后访问 <code>http://localhost:8786</code>，创建自己的账号。管理码仅保存在部署电脑，请妥善保管。</p>
+<pre>sh study install</pre></div></section>
+<section id="care"><small>部署管理</small><h2>更新程序，也更新书库</h2>
+<details open><summary>怎样知道有更新？</summary><p>管理服务运行时每 6 小时检查一次。学习首页出现「有新版本」后，进入部署管理。也可以在部署电脑打开 <code>http://127.0.0.1:8787</code>，输入管理码，点击「检查更新」。重启电脑后运行 <code>sh study start</code> 重新启动管理服务。</p></details>
+<details><summary>怎样安装更新？</summary><p>让所有账号先保存进度，再点「备份并更新」。下载完成后服务会短暂停止，校验备份、迁移数据并检查新版本。完成后重新登录。找不到管理码时，在终端运行 <code>sh study manage</code>。</p></details>
+<details><summary>如何备份和回退？</summary><p>点「立即备份」，将 <code>~/.yanxishi-docker/backups</code> 中完整的编号目录另存一份。在终端运行 <code>sh study restore 备份编号</code> 恢复，或 <code>sh study rollback</code> 回退。确认前请注意，所有账号将回到所选快照的状态，后续记录不会合并。</p></details>
+<details><summary>网页和学习记录在哪里？</summary><p>这个网站提供演示和操作说明。研习室运行在部署电脑上，仅本机可访问。记录保存在本机 Docker 数据卷，关闭电脑后学习服务也会停止。请勿删除数据卷或将管理端口映射到公网。</p></details>
+</section></main>
+<footer>研习室　© 2026 CHNragdoll　·　<a href="LICENSE">Software License</a></footer>
+<script src="site.js"></script></body></html>
