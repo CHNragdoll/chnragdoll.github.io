@@ -1,0 +1,25 @@
+const player=document.querySelector('video'), tabs=document.querySelectorAll('[data-film]')
+function show(film,time=0){
+ for(const tab of tabs)tab.setAttribute('aria-pressed',String(tab.dataset.film===film))
+ if(player.getAttribute('src')!==film+'.mp4'){
+   player.poster=film+'.jpg'
+   const track=player.querySelector('track')
+   if(film==='teaser')track.removeAttribute('src') // Captions are burned in.
+   else track.src=film+'.vtt'
+   player.src=film+'.mp4'
+ }
+ player.setAttribute('aria-label','研习室'+({tour:'完整演示',trailer:'产品短片',teaser:'预告短片'})[film])
+ player.currentTime=time
+ player.play().catch(()=>player.focus())
+}
+for(const tab of tabs){
+ const [title,time]=tab.textContent.split('　')
+ const duration=document.createElement('span')
+ duration.textContent=time
+ tab.replaceChildren(title,' ',duration)
+}
+for(const tab of tabs)tab.onclick=()=>show(tab.dataset.film)
+for(const button of document.querySelectorAll('[data-time]'))button.onclick=()=>{
+ show('tour',Number(button.dataset.time))
+ player.scrollIntoView({block:'center'})
+}

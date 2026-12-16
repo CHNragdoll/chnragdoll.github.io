@@ -1,0 +1,79 @@
+Yanxishi Software License
+Version 2.0 | Personal self-hosting
+
+Copyright (c) 2026 the respective Yanxishi rights holders.
+All rights reserved.
+
+1. Scope
+
+This agreement is between you and the rights holders of the original
+Yanxishi materials distributed by CHNragdoll (the "Licensor"). It covers
+the first-party materials in CHNragdoll/kaoyan-platform and official
+releases supplied under these terms (the "Software"). These include
+frontend and backend code, scheduling and other algorithm implementations,
+database schemas, API implementations, build and deployment scripts,
+original interface designs, artwork, documentation and media. It covers
+source code, compiled forms and the corresponding parts of container images.
+
+2. Free personal use
+
+If you accept these terms, the Licensor grants you a limited, non-exclusive,
+non-transferable, non-sublicensable license at no charge to install, configure
+and run official releases on systems you control for private, non-commercial
+study by you and members of your household. You may use private remote access
+for these users, install official updates, make necessary private copies,
+back up, migrate and restore your installation, and export your own data.
+If you decline, do not install or use the Software under this agreement.
+
+3. Restrictions
+
+Except as permitted by this agreement, by separate written permission from
+the Licensor, or by applicable law that cannot be waived, you may not
+
+  (a) sell, rent, sublicense, publish, share, mirror, repackage or otherwise
+      distribute the Software or any part of it, including container layers,
+      source files, binaries and modified copies
+  (b) offer hosted access, API proxies, managed deployments or shared
+      installations outside your household, whether paid or free, or use
+      the Software for commercial, institutional or advertising purposes
+  (c) extract, reverse engineer, decompile, disassemble, translate, modify,
+      port or create derivative works of the Software, or incorporate its
+      protected expression into another product
+  (d) remove, obscure, alter or bypass rights notices, attribution,
+      watermarks, signatures, license checks or access controls
+  (e) impersonate the publisher, claim official endorsement or use the
+      Software to obtain or distribute content or personal data without
+      authorization.
+
+4. Separate rights
+
+Third-party components remain subject to their own licenses. Those licenses
+control for the components they cover. This agreement grants no independent
+rights to third-party exam papers, books, vocabulary resources, recordings,
+fonts, images or other learning materials. No trademark license is granted.
+No exclusive rights are claimed here over facts, ideas or methods as such.
+
+You retain your rights in your notes, annotations, uploads and study records.
+This agreement does not revoke rights already granted under separate terms
+or restrict rights that applicable law makes non-waivable, including any
+such rights to make backups, make necessary changes or study the Software.
+
+5. Term and termination
+
+This license continues while you comply with these terms. The Licensor may
+terminate it for a material breach, subject to applicable law. Upon termination,
+stop using the Software and delete copies you have no right to retain. You
+may retain and export your own data. More restrictive terms for future
+versions require separate acceptance and do not retroactively change the
+terms of copies already licensed.
+
+6. Warranty and responsibility
+
+To the extent permitted by law, the Software is provided "as is", without
+warranties of uninterrupted operation, accuracy or fitness for a particular
+purpose. You are responsible for securing your installation and maintaining
+independent backups. Nothing here excludes any mandatory warranty, remedy
+or liability that cannot lawfully be excluded.
+
+For other uses, obtain written permission in advance from the relevant
+rights holders. Contact the publisher at https://github.com/CHNragdoll.
