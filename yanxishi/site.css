@@ -4,3 +4,7 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .tabs button{white-space:nowrap;font-variant-numeric:tabular-nums}.tabs span{margin-left:4px}
 @media(max-width:560px){.tabs{display:grid;grid-template-columns:repeat(3,1fr);border-radius:26px;background:#e9eff7;padding:4px}.tabs button{font-size:14px;padding:6px 0;line-height:1.5}.tabs span{display:block;margin:0;font-size:12px}}
+
+.install-command{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.install-command pre{flex:1 1 32rem;min-width:0;margin:0;overflow-wrap:anywhere;user-select:all}
+.install-command .primary{padding:10px 18px}

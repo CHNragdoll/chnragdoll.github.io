@@ -25,3 +25,18 @@ for(const button of document.querySelectorAll('[data-time]'))button.onclick=()=>
  show('tour',Number(button.dataset.time))
  player.scrollIntoView({block:'center'})
 }
+
+const copyCommand=document.querySelector('#copy-command')
+let resetCopy
+if(copyCommand) copyCommand.onclick=async()=>{
+ const command=document.querySelector('#command')
+ try{
+  await navigator.clipboard.writeText(command.textContent)
+  copyCommand.textContent='已复制'
+ }catch{
+  window.getSelection().selectAllChildren(command)
+  copyCommand.textContent='请手动复制'
+ }
+ clearTimeout(resetCopy)
+ resetCopy=setTimeout(()=>copyCommand.textContent='复制命令',3000)
+}
