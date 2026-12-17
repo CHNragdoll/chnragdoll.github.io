@@ -3,10 +3,14 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>研习室 · 考研真题、笔记与复习</title>
 <meta name="description" content="在自己的电脑上做历年真题，核对答案、写批注，用红宝书回查原句，分开复习单词和错题。">
-<link rel="icon" href="book.svg"><link rel="stylesheet" href="site.css?v=win1">
+<link rel="icon" href="book.svg"><link rel="stylesheet" href="site.css?v=stars2">
 </head><body>
 <header><a class="brand" href="./"><img width="34" src="book.svg" alt="">研习室</a>
-<nav><a href="guide.html#guide/start">使用指南</a><a href="#install">下载安装</a><a href="#care">更新与备份</a></nav></header>
+<nav><a href="guide.html#guide/start">使用指南</a><a href="#install">下载安装</a><a href="#care">更新与备份</a></nav>
+<div class="repos" role="group" aria-label="GitHub 项目">
+  <a href="https://github.com/CHNragdoll/yanxishi" target="_blank" rel="noopener noreferrer" aria-label="在 GitHub 上为研习室点 Star" title="打开研习室仓库，在右上角点 Star">研习室 <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.9"><path d="m12 2 3.1 6.5 7.2 1-5.2 5 1.2 7-6.3-3.4-6.3 3.4 1.2-7-5.2-5 7.2-1Z"/></svg><span hidden></span></a>
+  <a href="https://github.com/CHNragdoll/anki-pipeline" target="_blank" rel="noopener noreferrer" aria-label="在 GitHub 上为Anki Pipeline点 Star" title="打开Anki Pipeline仓库，在右上角点 Star">Anki Pipeline <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.9"><path d="m12 2 3.1 6.5 7.2 1-5.2 5 1.2 7-6.3-3.4-6.3 3.4 1.2-7-5.2-5 7.2-1Z"/></svg><span hidden></span></a>
+</div></header>
 <main>
 <div class="hero"><div class="intro"><small>考研自习工具　/　Windows、Mac 与 Docker</small>
 <h1>做过的题，<br>接着复习。</h1>
@@ -65,5 +69,5 @@
 <details><summary>如何备份和回退？</summary><p>点「立即备份」，将 <code>~/.yanxishi-docker/backups</code> 中完整的编号目录另存一份。在终端运行 <code>sh ~/.yanxishi-docker/study restore 备份编号</code> 恢复，或 <code>sh ~/.yanxishi-docker/study rollback</code> 回退。确认前请注意，所有账号将回到所选快照的状态，后续记录不会合并。</p></details>
 <details><summary>网页和学习记录在哪里？</summary><p>这个网站提供演示和操作说明。研习室运行在部署电脑上，仅本机可访问。记录保存在本机 Docker 数据卷，关闭电脑后学习服务也会停止。请勿删除数据卷或将管理端口映射到公网。</p></details>
 </section></main>
-<footer>研习室　© 2026 CHNragdoll　·　<a href="https://github.com/CHNragdoll/yanxishi">GitHub · Star</a>　·　<a href="LICENSE">Software License</a></footer>
-<script src="site.js?v=install1"></script></body></html>
+<footer>研习室　© 2026 CHNragdoll　·　<a href="https://github.com/CHNragdoll/yanxishi">研习室 GitHub</a>　·　<a href="https://github.com/CHNragdoll/anki-pipeline">Anki Pipeline</a>　·　<a href="LICENSE">Software License</a></footer>
+<script src="site.js?v=stars2"></script></body></html>

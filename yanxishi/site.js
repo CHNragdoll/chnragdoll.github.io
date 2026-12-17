@@ -40,3 +40,15 @@ if(copyCommand) copyCommand.onclick=async()=>{
  clearTimeout(resetCopy)
  resetCopy=setTimeout(()=>copyCommand.textContent='复制命令',3000)
 }
+
+for (const link of document.querySelectorAll('.repos a')) {
+  const starCount = link.querySelector('span')
+  fetch('https://img.shields.io/github/stars' + link.pathname + '.json', {
+    credentials: 'omit', referrerPolicy: 'no-referrer'
+  }).then(response => response.ok ? response.json() : null).then(badge => {
+    const count = badge?.message
+    if (!/^\d[\d,.]*[kKmM]?$/.test(count)) return
+    starCount.textContent = count
+    starCount.hidden = false
+  }).catch(() => { /* Each repository link also works without the count. */ })
+}

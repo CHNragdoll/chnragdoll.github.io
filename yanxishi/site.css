@@ -17,3 +17,28 @@
 #windows,#mac,#docker{scroll-margin-top:24px}
 .systems{margin-bottom:30px}
 .systems a{border-bottom:2px solid #98bde9;padding:4px 0}
+
+header{column-gap:24px}
+header nav{margin-left:auto}
+.repos,.repos a{display:flex;align-items:center}
+.repos{gap:22px;font-size:14px;font-weight:600}
+.repos::before{content:"";height:18px;border-left:1px solid #122d4c30}
+.repos a{gap:4px;min-height:34px;color:inherit;white-space:nowrap}
+.repos svg{margin-left:2px;color:#0766d6}
+.repos span{font-variant-numeric:tabular-nums;color:#075fc3}
+.repos a:is(:hover,:focus-visible){color:#075fc3;text-decoration:none}
+.repos a:is(:hover,:focus-visible) svg{fill:#0766d6}
+@media(max-width:920px){
+ header,.repos,header nav{gap:14px}
+ .repos{font-size:13px}
+}
+@media(max-width:790px){
+ header{flex-wrap:wrap;gap:4px 8px;border-radius:24px}
+ .repos{width:100%;justify-content:space-around;border-top:1px solid #122d4c14}
+ .repos::before{display:none}
+ .repos a{min-height:38px}
+ header nav{gap:10px}
+ header nav a{font-size:12px}
+ header{padding-bottom:4px}
+}
+@media(max-width:360px){header nav{gap:6px}.brand{font-size:15px;gap:4px}.brand img{width:22px}}
