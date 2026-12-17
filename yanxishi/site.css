@@ -8,3 +8,9 @@
 .install-command{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
 .install-command pre{flex:1 1 32rem;min-width:0;margin:0;overflow-wrap:anywhere;user-select:all}
 .install-command .primary{padding:10px 18px}
+.mac-options{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,26rem),1fr));gap:16px}
+.mac-options .box{align-content:start;gap:18px}
+.mac-options h3{margin:0}
+.file-links{display:flex;align-items:center;flex-wrap:wrap;gap:10px 20px}
+.file-links a{font-weight:600}
+#docker{margin-top:40px}

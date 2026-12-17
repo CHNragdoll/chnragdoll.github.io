@@ -3,15 +3,15 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>研习室 · 考研真题、笔记与复习</title>
 <meta name="description" content="在自己的电脑上做历年真题，核对答案、写批注，用红宝书回查原句，分开复习单词和错题。">
-<link rel="icon" href="book.svg"><link rel="stylesheet" href="site.css?v=install1">
+<link rel="icon" href="book.svg"><link rel="stylesheet" href="site.css?v=mac3">
 </head><body>
 <header><a class="brand" href="./"><img width="34" src="book.svg" alt="">研习室</a>
-<nav><a href="guide.html#guide/start">使用指南</a><a href="#install">本机部署</a><a href="#care">更新与备份</a></nav></header>
+<nav><a href="guide.html#guide/start">使用指南</a><a href="#install">下载安装</a><a href="#care">更新与备份</a></nav></header>
 <main>
 <div class="hero"><div class="intro"><small>考研自习工具　/　Mac 与 Docker</small>
 <h1>做过的题，<br>接着复习。</h1>
 <p>从一道真题出发，把选项、批注和解题思路放在一起。下次打开研习室，接着上次的进度学。</p>
-<a class="primary" href="#install">查看部署指南　↓</a>　<a href="guide.html#guide/start">使用指南 →</a>
+<a class="primary" href="#install">下载与安装　↓</a>　<a href="guide.html#guide/start">使用指南 →</a>
 </div>
 <div id="show"><div class="screen"><video controls playsinline preload="metadata" poster="trailer.jpg" src="trailer.mp4?v=85f9edb3e73f" aria-label="研习室产品短片"><track kind="captions" src="trailer.vtt?v=85f9edb3e73f" srclang="zh" label="中文"></video></div>
 <div class="tabs"><button data-film="trailer" aria-pressed="true">产品短片　01:31</button><button data-film="tour" aria-pressed="false">完整演示　10:59</button><button data-film="teaser" aria-pressed="false">预告短片　01:35</button></div></div></div>
@@ -24,13 +24,20 @@
 <button data-time="445.42"><b>05　分开复习</b>单词单独安排每日额度。错题和笔记按来源筛选，翻面后评分。<em>07:25　↗</em></button>
 <button data-time="591.04"><b>06　回看与导出</b>从收藏夹回到原题，查看笔记和学习记录，再按科目查找资料。<em>09:51　↗</em></button>
 </div><p><a href="guide.html#guide/start">查看完整使用指南　→</a></p></section>
-<section id="install"><small>个人免费使用</small><h2>部署到自己的电脑</h2>
-<div class="box"><h3>Mac 预览版</h3>
-<p>适用于 Apple 芯片 Mac，macOS 14 及以上。无需 Docker。轻量版按需下载，支持后台预存全部书库。完整本地版自带书库和视频。</p>
-<p><a class="primary" href="https://github.com/CHNragdoll/yanxishi/releases/download/mac-v1.0.0-preview.3/Yanxishi-Lite-1.0.0-preview.3-arm64.dmg">下载轻量版 · 301 MB</a>　<a href="https://github.com/CHNragdoll/yanxishi/releases/tag/mac-v1.0.0-preview.3">完整本地版 · 5.63 GB</a></p>
-<p>预览版未经 Apple 公证。请先核对文件来源及校验值。<a href="https://github.com/CHNragdoll/yanxishi/blob/main/MAC.md">查看安装与更新说明</a></p></div>
-<h3>Docker 个人版</h3>
-<p id="availability"><a href="https://github.com/CHNragdoll/yanxishi/releases/latest">下载 Docker 启动文件</a>　<a href="https://github.com/CHNragdoll/yanxishi/blob/main/DEPLOY.md">完整部署指南</a></p>
+<section id="install"><small>个人免费使用</small><h2>下载与安装</h2>
+<h3>Mac 预览版 · 1.0.0 Preview 3</h3>
+<p>适用于 Apple 芯片 Mac，需 macOS 14 或更高版本。两版共用本机学习记录，无需 Docker。</p>
+<div class="mac-options">
+<div class="box"><h3>轻量版 · 301 MB</h3>
+<p>先安装，打开资料时按需下载。也可以在「下载 → 离线书库」后台下载全部书库。演示视频需联网播放。</p>
+<div class="file-links"><a class="primary" href="https://github.com/CHNragdoll/yanxishi/releases/download/mac-v1.0.0-preview.3/Yanxishi-Lite-1.0.0-preview.3-arm64.dmg">下载轻量版 DMG</a><a href="https://github.com/CHNragdoll/yanxishi/releases/download/mac-v1.0.0-preview.3/Yanxishi-Lite-1.0.0-preview.3-arm64.dmg.sha256">轻量版 SHA-256</a></div></div>
+<div class="box"><h3>完整本地版 · 5.63 GB</h3>
+<p>内含书库、指南和视频。下载全部三个分卷，将解压后的合并工具与分卷放在同一目录，双击工具生成 DMG。请预留 18 GB。</p>
+<div class="file-links"><a href="https://github.com/CHNragdoll/yanxishi/releases/download/mac-v1.0.0-preview.3/Yanxishi-1.0.0-preview.3-arm64.dmg.part01">分卷 1 · 1.90 GB</a><a href="https://github.com/CHNragdoll/yanxishi/releases/download/mac-v1.0.0-preview.3/Yanxishi-1.0.0-preview.3-arm64.dmg.part02">分卷 2 · 1.90 GB</a><a href="https://github.com/CHNragdoll/yanxishi/releases/download/mac-v1.0.0-preview.3/Yanxishi-1.0.0-preview.3-arm64.dmg.part03">分卷 3 · 1.83 GB</a></div>
+<div class="file-links"><a href="https://github.com/CHNragdoll/yanxishi/releases/download/mac-v1.0.0-preview.3/Join-Yanxishi.zip">下载合并工具</a><a href="https://github.com/CHNragdoll/yanxishi/releases/download/mac-v1.0.0-preview.3/Yanxishi-1.0.0-preview.3-arm64.dmg.sha256">完整 DMG 的 SHA-256</a></div></div></div>
+<p>预览版未经 Apple 公证。请先核对文件来源及校验值。<a href="https://github.com/CHNragdoll/yanxishi/blob/main/MAC.md">安装与更新说明</a>　<a href="https://github.com/CHNragdoll/yanxishi/releases/tag/mac-v1.0.0-preview.3">查看版本详情</a></p>
+<h3 id="docker">Docker 个人版</h3>
+<p id="availability" class="file-links"><a href="https://github.com/CHNragdoll/yanxishi/releases/download/v1.0.0/study">下载启动脚本</a><a href="https://github.com/CHNragdoll/yanxishi/releases/download/v1.0.0/study.sha256">脚本 SHA-256</a><a href="https://github.com/CHNragdoll/yanxishi/blob/main/DEPLOY.md">完整部署指南</a></p>
 <div class="box"><h3>1　启动 Docker</h3>
 <p>支持 Apple 芯片和 x86-64 电脑。使用 Docker Linux 容器和 Compose v2.20 以上版本，Windows 请在 WSL 中操作。至少预留 25 GB，首次安装需连接 Docker Hub 和 GitHub Container Registry。</p>
 <h3>2　复制到终端运行</h3>
