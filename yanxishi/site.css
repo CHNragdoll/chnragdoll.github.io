@@ -13,4 +13,7 @@
 .mac-options h3{margin:0}
 .file-links{display:flex;align-items:center;flex-wrap:wrap;gap:10px 20px}
 .file-links a{font-weight:600}
-#docker{margin-top:40px}
+#mac,#docker{margin-top:40px}
+#windows,#mac,#docker{scroll-margin-top:24px}
+.systems{margin-bottom:30px}
+.systems a{border-bottom:2px solid #98bde9;padding:4px 0}
