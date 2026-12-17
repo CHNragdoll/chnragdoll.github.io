@@ -3,7 +3,7 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>研习室 · 考研真题、笔记与复习</title>
 <meta name="description" content="在自己的电脑上做历年真题，核对答案、写批注，用红宝书回查原句，分开复习单词和错题。">
-<link rel="icon" href="book.svg"><link rel="stylesheet" href="site.css">
+<link rel="icon" href="book.svg"><link rel="stylesheet" href="site.css?v=install1">
 </head><body>
 <header><a class="brand" href="./"><img width="34" src="book.svg" alt="">研习室</a>
 <nav><a href="guide.html#guide/start">使用指南</a><a href="#install">本机部署</a><a href="#care">更新与备份</a></nav></header>
@@ -25,20 +25,20 @@
 <button data-time="591.04"><b>06　回看与导出</b>从收藏夹回到原题，查看笔记和学习记录，再按科目查找资料。<em>09:51　↗</em></button>
 </div><p><a href="guide.html#guide/start">查看完整使用指南　→</a></p></section>
 <section id="install"><small>个人免费使用</small><h2>部署到自己的电脑</h2>
-<p id="availability"><a href="https://github.com/CHNragdoll/yanxishi/releases/latest">下载启动脚本和校验文件 →</a>　<a href="https://github.com/CHNragdoll/yanxishi/blob/main/DEPLOY.md">完整部署指南</a></p>
-<div class="box"><h3>1　准备 Docker</h3>
+<p id="availability"><a href="https://github.com/CHNragdoll/yanxishi/releases/latest">手动下载安装文件</a>　<a href="https://github.com/CHNragdoll/yanxishi/blob/main/DEPLOY.md">完整部署指南</a></p>
+<div class="box"><h3>1　启动 Docker</h3>
 <p>支持 Apple 芯片和 x86-64 电脑。使用 Docker Linux 容器和 Compose v2.20 以上版本，Windows 请在 WSL 中操作。至少预留 25 GB，首次安装需连接 Docker Hub 和 GitHub Container Registry。</p>
-<h3>2　校验启动脚本</h3>
-<p>将 <code>study</code> 和 <code>study.sha256</code> 保存到同一个目录，打开终端进入该目录，阅读脚本和<a href="LICENSE">英文许可</a>。macOS 使用下方命令，Linux 可用 <code>sha256sum -c study.sha256</code>。</p>
-<pre>shasum -a 256 -c study.sha256</pre>
-<h3>3　安装并注册</h3>
-<p>确认校验成功后运行下面的命令，阅读许可，同意后输入 <code>ACCEPT</code>。服务启动后访问 <code>http://localhost:8786</code>，创建自己的账号。管理码仅保存在部署电脑，请妥善保管。</p>
-<pre>sh study install</pre></div></section>
+<h3>2　复制到终端运行</h3>
+<div class="install-command"><pre id="command">curl -fsSL https://chnragdoll.github.io/yanxishi/install.sh | sh</pre><button class="primary" type="button" id="copy-command" aria-live="polite">复制命令</button></div>
+<p><a href="install.sh">安装脚本</a>会自动下载启动文件并核对 SHA-256。阅读<a href="LICENSE">英文许可</a>，同意后输入 <code>ACCEPT</code> 并回车。</p>
+<h3>3　进入研习室</h3>
+<p>保存终端显示的管理码。启动完成后，打开 <a href="http://localhost:8786/">本机研习室</a> 注册账号。已有安装可直接在管理页更新。</p>
+</div></section>
 <section id="care"><small>部署管理</small><h2>更新程序，也更新书库</h2>
-<details open><summary>怎样知道有更新？</summary><p>管理服务运行时每 6 小时检查一次。学习首页出现「有新版本」后，进入部署管理。也可以在部署电脑打开 <code>http://127.0.0.1:8787</code>，输入管理码，点击「检查更新」。重启电脑后运行 <code>sh study start</code> 重新启动管理服务。</p></details>
-<details><summary>怎样安装更新？</summary><p>Docker 会复用本机已有且未变化的镜像层。只更新功能时，无需重新下载未变化的视频和书库。让所有账号先保存进度，再点「备份并更新」。下载完成后服务会短暂停止，校验备份、迁移数据并检查新版本。完成后重新登录。找不到管理码时，在终端运行 <code>sh study manage</code>。</p></details>
-<details><summary>如何备份和回退？</summary><p>点「立即备份」，将 <code>~/.yanxishi-docker/backups</code> 中完整的编号目录另存一份。在终端运行 <code>sh study restore 备份编号</code> 恢复，或 <code>sh study rollback</code> 回退。确认前请注意，所有账号将回到所选快照的状态，后续记录不会合并。</p></details>
+<details open><summary>怎样知道有更新？</summary><p>管理服务运行时每 6 小时检查一次。学习首页出现「有新版本」后，进入部署管理。也可以在部署电脑打开 <code>http://127.0.0.1:8787</code>，输入管理码，点击「检查更新」。重启电脑后运行 <code>sh ~/.yanxishi-docker/study start</code> 重新启动管理服务。</p></details>
+<details><summary>怎样安装更新？</summary><p>Docker 会复用本机已有且未变化的镜像层。只更新功能时，无需重新下载未变化的视频和书库。让所有账号先保存进度，再点「备份并更新」。下载完成后服务会短暂停止，校验备份、迁移数据并检查新版本。完成后重新登录。找不到管理码时，在终端运行 <code>sh ~/.yanxishi-docker/study manage</code>。</p></details>
+<details><summary>如何备份和回退？</summary><p>点「立即备份」，将 <code>~/.yanxishi-docker/backups</code> 中完整的编号目录另存一份。在终端运行 <code>sh ~/.yanxishi-docker/study restore 备份编号</code> 恢复，或 <code>sh ~/.yanxishi-docker/study rollback</code> 回退。确认前请注意，所有账号将回到所选快照的状态，后续记录不会合并。</p></details>
 <details><summary>网页和学习记录在哪里？</summary><p>这个网站提供演示和操作说明。研习室运行在部署电脑上，仅本机可访问。记录保存在本机 Docker 数据卷，关闭电脑后学习服务也会停止。请勿删除数据卷或将管理端口映射到公网。</p></details>
 </section></main>
 <footer>研习室　© 2026 CHNragdoll　·　<a href="LICENSE">Software License</a></footer>
-<script src="site.js?v=85f9edb3e73f"></script></body></html>
+<script src="site.js?v=install1"></script></body></html>
