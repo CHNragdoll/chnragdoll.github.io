@@ -15,7 +15,17 @@
 .file-links a{font-weight:600}
 #mac,#docker{margin-top:40px}
 #windows,#mac,#docker{scroll-margin-top:24px}
-.systems{margin-bottom:30px}
+.systems{margin-bottom:22px;color:#075fc3;font-size:16px}
+#install [id]{scroll-margin-top:24px}
+.offline-tip{background:#e7f2ff;padding:20px 24px;border-radius:16px;margin-bottom:16px}
+.offline-tip strong{font-size:18px}
+.offline-tip p{margin:5px 0 10px}
+.browser-options .box{display:flex;flex-direction:column;gap:12px}
+.browser-options ul{margin:0;padding-left:1.25em}
+.browser-options li+li{margin-top:6px}
+.browser-options .file-links{margin-top:auto;padding-top:6px}
+.web-storage{font-size:15px;color:#45607e;margin:14px 0 36px}
+@media(max-width:480px){.systems{font-size:14px;gap:6px 12px}.offline-tip{padding:16px}.offline-tip .file-links{gap:4px 16px}}
 .systems a{border-bottom:2px solid #98bde9;padding:4px 0}
 
 header{column-gap:24px}
