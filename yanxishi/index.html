@@ -3,7 +3,7 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>研习室 · 考研真题、笔记与复习</title>
 <meta name="description" content="在手机或电脑上做历年真题，核对答案、写批注，用红宝书回查原句，分开复习单词和错题。">
-<link rel="icon" href="book.svg"><link rel="stylesheet" href="site.css?v=stars2">
+<link rel="icon" href="book.svg"><link rel="stylesheet" href="site.css?v=webpwa1">
 </head><body>
 <header><a class="brand" href="./"><img width="34" src="book.svg" alt="">研习室</a>
 <nav><a href="guide.html#guide/start">使用指南</a><a href="#install">下载安装</a><a href="#care">更新与备份</a></nav>
@@ -12,7 +12,7 @@
   <a href="https://github.com/CHNragdoll/anki-pipeline" target="_blank" rel="noopener noreferrer" aria-label="在 GitHub 上为Anki Pipeline点 Star" title="打开Anki Pipeline仓库，在右上角点 Star">Anki Pipeline <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.9"><path d="m12 2 3.1 6.5 7.2 1-5.2 5 1.2 7-6.3-3.4-6.3 3.4 1.2-7-5.2-5 7.2-1Z"/></svg><span hidden></span></a>
 </div></header>
 <main>
-<div class="hero"><div class="intro"><small>考研自习工具　/　网页版与客户端</small>
+<div class="hero"><div class="intro"><small>考研自习工具　/　网页版、PWA 与客户端</small>
 <h1>做过的题，<br>接着复习。</h1>
 <p>从一道真题出发，把选项、批注和解题思路放在一起。下次打开研习室，接着上次的进度学。</p>
 <a class="primary" href="https://yanxishi-local.chnragdoll.workers.dev/yanxishi/app/">立即开始学习 →</a>　<a href="#install">下载安装 ↓</a>
@@ -29,14 +29,32 @@
 <button data-time="591.04"><b>06　回看与导出</b>从收藏夹回到原题，查看笔记和学习记录，再按科目查找资料。<em>09:51　↗</em></button>
 </div><p><a href="guide.html#guide/start">查看完整使用指南　→</a></p></section>
 <section id="install"><small>个人免费使用</small><h2>下载与安装</h2>
-<div class="file-links systems"><a href="#windows">Windows</a><a href="#mac">macOS</a><a href="#docker">Docker</a></div>
+<nav class="file-links systems" aria-label="选择使用方式"><a href="#web">网页版</a><a href="#pwa">PWA</a><a href="#windows">Windows</a><a href="#mac">macOS</a><a href="#docker">Docker</a></nav>
+<aside class="offline-tip">
+<strong>长期备考，建议直接下载完整离线版</strong>
+<p>网页版和 PWA 使用 Cloudflare 免费服务。首次打开和下载新资料时需要联网，网络或服务波动可能影响加载。Windows 和 Mac 完整版自带书库、指南和视频，装好后可以断网学习。</p>
+<div class="file-links"><a href="#windows-offline">Windows 完整离线版 ↓</a><a href="#mac-offline">Mac 完整本地版 ↓</a></div>
+</aside>
+<div class="mac-options browser-options">
+<div class="box" id="web"><h3>网页版 · 打开即用</h3>
+<p>手机、平板和电脑都能用，无需注册。选一套真题就能开始，资料按需下载。</p>
+<p>想离线做题？在「下载」里选好科目和年份，等试卷显示「已保存」后再断网。</p>
+<div class="file-links"><a class="primary" href="https://yanxishi-local.chnragdoll.workers.dev/yanxishi/app/">打开网页版 →</a></div></div>
+<div class="box" id="pwa"><h3>PWA · 安装到桌面</h3>
+<p>把同一个网页版装到主屏幕或桌面，之后点图标就能打开。安装时不会下载整套书库。</p>
+<ul><li><b>iPhone / iPad</b>　用 Safari 打开，点「分享」→「添加到主屏幕」。</li>
+<li><b>安卓 / 电脑</b>　用 Chrome 或 Edge 打开，点「安装研习室」或浏览器菜单里的安装选项。</li>
+<li><b>鸿蒙</b>　可在浏览器菜单找「添加至桌面」，部分设备只会创建快捷方式。</li></ul>
+<div class="file-links"><a class="primary" href="https://yanxishi-local.chnragdoll.workers.dev/yanxishi/app/">打开网页版并安装 →</a></div></div>
+</div>
+<p class="web-storage">网页版和 PWA 的学习记录保存在当前浏览器或应用内，不会自动跨设备同步。换设备或清除数据前，请到「下载 → 本机备份」导出记录。</p>
 <h3 id="windows">Windows 预览版 · 1.0.0 Preview 1</h3>
 <p>面向 Windows 10 / 11 x64。无需 Docker，通过本机控制窗口打开浏览器学习。两版共用本机学习记录。</p>
 <div class="mac-options">
 <div class="box"><h3>轻量版</h3>
 <p>只需一个安装包。首次打开资料时按需下载，也可以在「下载 → 离线书库」后台下载全部。演示视频需联网播放。</p>
 <div class="file-links"><a class="primary" href="https://github.com/CHNragdoll/yanxishi/releases/download/win-v1.0.0-preview.1/Yanxishi-Lite-1.0.0-preview.1-x64.exe">下载轻量版 EXE</a></div></div>
-<div class="box"><h3>完整离线版</h3>
+<div class="box" id="windows-offline"><h3>完整离线版</h3>
 <p>请下载下方全部四个文件，放在同一文件夹，双击 EXE 安装。无需手动合并。含书库、指南和视频，建议预留 15 GB。</p>
 <div class="file-links"><a class="primary" href="https://github.com/CHNragdoll/yanxishi/releases/download/win-v1.0.0-preview.1/Yanxishi-Offline-1.0.0-preview.1-x64.exe">下载离线版 EXE</a></div>
 <div class="file-links"><a href="https://github.com/CHNragdoll/yanxishi/releases/download/win-v1.0.0-preview.1/Yanxishi-Books-v1.part01">分卷 1 · 1.90 GB</a><a href="https://github.com/CHNragdoll/yanxishi/releases/download/win-v1.0.0-preview.1/Yanxishi-Books-v1.part02">分卷 2 · 1.90 GB</a><a href="https://github.com/CHNragdoll/yanxishi/releases/download/win-v1.0.0-preview.1/Yanxishi-Books-v1.part03">分卷 3 · 1.14 GB</a></div></div></div>
@@ -48,7 +66,7 @@
 <div class="box"><h3>轻量版 · 301 MB</h3>
 <p>先安装，打开资料时按需下载。也可以在「下载 → 离线书库」后台下载全部书库。演示视频需联网播放。</p>
 <div class="file-links"><a class="primary" href="https://github.com/CHNragdoll/yanxishi/releases/download/mac-v1.0.0-preview.3/Yanxishi-Lite-1.0.0-preview.3-arm64.dmg">下载轻量版 DMG</a><a href="https://github.com/CHNragdoll/yanxishi/releases/download/mac-v1.0.0-preview.3/Yanxishi-Lite-1.0.0-preview.3-arm64.dmg.sha256">轻量版 SHA-256</a></div></div>
-<div class="box"><h3>完整本地版 · 5.63 GB</h3>
+<div class="box" id="mac-offline"><h3>完整本地版 · 5.63 GB</h3>
 <p>内含书库、指南和视频。下载全部三个分卷，将解压后的合并工具与分卷放在同一目录，双击工具生成 DMG。请预留 18 GB。</p>
 <div class="file-links"><a href="https://github.com/CHNragdoll/yanxishi/releases/download/mac-v1.0.0-preview.3/Yanxishi-1.0.0-preview.3-arm64.dmg.part01">分卷 1 · 1.90 GB</a><a href="https://github.com/CHNragdoll/yanxishi/releases/download/mac-v1.0.0-preview.3/Yanxishi-1.0.0-preview.3-arm64.dmg.part02">分卷 2 · 1.90 GB</a><a href="https://github.com/CHNragdoll/yanxishi/releases/download/mac-v1.0.0-preview.3/Yanxishi-1.0.0-preview.3-arm64.dmg.part03">分卷 3 · 1.83 GB</a></div>
 <div class="file-links"><a href="https://github.com/CHNragdoll/yanxishi/releases/download/mac-v1.0.0-preview.3/Join-Yanxishi.zip">下载合并工具</a><a href="https://github.com/CHNragdoll/yanxishi/releases/download/mac-v1.0.0-preview.3/Yanxishi-1.0.0-preview.3-arm64.dmg.sha256">完整 DMG 的 SHA-256</a></div></div></div>
@@ -67,7 +85,7 @@
 <details open><summary>怎样知道有更新？</summary><p>管理服务运行时每 6 小时检查一次。学习首页出现「有新版本」后，进入部署管理。也可以在部署电脑打开 <code>http://127.0.0.1:8787</code>，输入管理码，点击「检查更新」。重启电脑后运行 <code>sh ~/.yanxishi-docker/study start</code> 重新启动管理服务。</p></details>
 <details><summary>怎样安装更新？</summary><p>Docker 会复用本机已有且未变化的镜像层。只更新功能时，无需重新下载未变化的视频和书库。让所有账号先保存进度，再点「备份并更新」。下载完成后服务会短暂停止，校验备份、迁移数据并检查新版本。完成后重新登录。找不到管理码时，在终端运行 <code>sh ~/.yanxishi-docker/study manage</code>。</p></details>
 <details><summary>如何备份和回退？</summary><p>点「立即备份」，将 <code>~/.yanxishi-docker/backups</code> 中完整的编号目录另存一份。在终端运行 <code>sh ~/.yanxishi-docker/study restore 备份编号</code> 恢复，或 <code>sh ~/.yanxishi-docker/study rollback</code> 回退。确认前请注意，所有账号将回到所选快照的状态，后续记录不会合并。</p></details>
-<details><summary>网页和学习记录在哪里？</summary><p>这个网站提供演示和操作说明。研习室运行在部署电脑上，仅本机可访问。记录保存在本机 Docker 数据卷，关闭电脑后学习服务也会停止。请勿删除数据卷或将管理端口映射到公网。</p></details>
+<details><summary>Docker 版的学习记录在哪里？</summary><p>Docker 版运行在部署电脑上，仅本机可访问。记录保存在本机 Docker 数据卷，关闭电脑后学习服务也会停止。请勿删除数据卷或将管理端口映射到公网。</p></details>
 </section></main>
 <footer>研习室　© 2026 CHNragdoll　·　<a href="https://github.com/CHNragdoll/yanxishi">研习室 GitHub</a>　·　<a href="https://github.com/CHNragdoll/anki-pipeline">Anki Pipeline</a>　·　<a href="LICENSE">Software License</a></footer>
 <script src="site.js?v=stars2"></script></body></html>
