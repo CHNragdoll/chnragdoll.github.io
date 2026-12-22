@@ -1,8 +1,43 @@
 <!doctype html>
 <html lang="zh-CN"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>研习室 · 考研真题、笔记与复习</title>
-<meta name="description" content="在手机或电脑上做历年真题，核对答案、写批注，用红宝书回查原句，分开复习单词和错题。">
+<title>研习室 Yanxishi｜考研真题在线刷题、英语查词与错题复习</title>
+<meta name="description" content="在研习室按科目和年份在线做考研真题，核对答案、手写批注，查英语单词并回看真题原句。错题、笔记和单词可分开复习。个人免费使用，支持网页版、PWA、Windows、macOS 和 Docker。">
+<link rel="canonical" href="https://chnragdoll.github.io/yanxishi/">
+<meta property="og:site_name" content="研习室 Yanxishi">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:type" content="website">
+<meta property="og:title" content="研习室 Yanxishi｜考研真题在线刷题、英语查词与错题复习">
+<meta property="og:description" content="在研习室按科目和年份在线做考研真题，核对答案、手写批注，查英语单词并回看真题原句。错题、笔记和单词可分开复习。个人免费使用，支持网页版、PWA、Windows、macOS 和 Docker。">
+<meta property="og:url" content="https://chnragdoll.github.io/yanxishi/">
+<meta property="og:image" content="https://chnragdoll.github.io/yanxishi/trailer.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "url": "https://chnragdoll.github.io/yanxishi/",
+  "name": "研习室",
+  "description": "在研习室按科目和年份在线做考研真题，核对答案、手写批注，查英语单词并回看真题原句。错题、笔记和单词可分开复习。个人免费使用，支持网页版、PWA、Windows、macOS 和 Docker。",
+  "inLanguage": "zh-CN",
+  "alternateName": "Yanxishi",
+  "sameAs": "https://github.com/CHNragdoll/yanxishi",
+  "mainEntity": {
+    "@type": "SoftwareApplication",
+    "name": "研习室 Yanxishi",
+    "applicationCategory": "EducationalApplication",
+    "operatingSystem": "Web, Windows, macOS",
+    "url": "https://yanxishi.dad.ac.cn/",
+    "installUrl": "https://chnragdoll.github.io/yanxishi/#install",
+    "offers": {
+      "@type": "Offer",
+      "price": 0,
+      "priceCurrency": "CNY",
+      "name": "个人使用"
+    }
+  }
+}
+</script>
 <link rel="icon" href="book.svg"><link rel="stylesheet" href="site.css?v=webpwa1">
 </head><body>
 <header><a class="brand" href="./"><img width="34" src="book.svg" alt="">研习室</a>
@@ -12,9 +47,9 @@
   <a href="https://github.com/CHNragdoll/anki-pipeline" target="_blank" rel="noopener noreferrer" aria-label="在 GitHub 上为Anki Pipeline点 Star" title="打开Anki Pipeline仓库，在右上角点 Star">Anki Pipeline <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.9"><path d="m12 2 3.1 6.5 7.2 1-5.2 5 1.2 7-6.3-3.4-6.3 3.4 1.2-7-5.2-5 7.2-1Z"/></svg><span hidden></span></a>
 </div></header>
 <main>
-<div class="hero"><div class="intro"><small>考研自习工具　/　网页版、PWA 与客户端</small>
+<div class="hero"><div class="intro"><small>研习室 Yanxishi　/　考研真题在线练习</small>
 <h1>做过的题，<br>接着复习。</h1>
-<p>从一道真题出发，把选项、批注和解题思路放在一起。下次打开研习室，接着上次的进度学。</p>
+<p>按科目和年份选卷，在线作答、查词、手写批注。把错题和笔记做成复习卡，下次接着学。</p>
 <a class="primary" href="https://yanxishi.dad.ac.cn/">立即开始学习 →</a>　<a href="#install">下载安装 ↓</a>
 </div>
 <div id="show"><div class="screen"><video controls playsinline preload="metadata" poster="trailer.jpg" src="trailer.mp4?v=85f9edb3e73f" aria-label="研习室产品短片"><track kind="captions" src="trailer.vtt?v=85f9edb3e73f" srclang="zh" label="中文"></video></div>
@@ -28,6 +63,12 @@
 <button data-time="445.42"><b>05　分开复习</b>单词单独安排每日额度。错题和笔记按来源筛选，翻面后评分。<em>07:25　↗</em></button>
 <button data-time="591.04"><b>06　回看与导出</b>从收藏夹回到原题，查看笔记和学习记录，再按科目查找资料。<em>09:51　↗</em></button>
 </div><p><a href="guide.html#guide/start">查看完整使用指南　→</a></p></section>
+<section id="practice"><small>真题练习</small><h2>从做题到复习</h2>
+<details><summary>怎样用考研真题计时练习？</summary><p>打开<a href="https://yanxishi.dad.ac.cn/">研习室网页版</a>，按科目和年份选择试卷。模拟考试时选整卷，专项练习时逐题作答。交卷后对照答案订正，保留首次作答记录。<a href="guide.html#guide/work">查看计时与作答步骤</a></p></details>
+<details><summary>怎样在英语真题里查词、回看原句？</summary><p>阅读时对照译文，在红宝书中查看释义和发音，再跳回真题原句辨别词义。单词有独立的每日复习额度。<a href="guide.html#guide/english">查看英语查词演示</a></p></details>
+<details><summary>怎样把错题和手写批注留到下次复习？</summary><p>选中文字或框选公式，写下推导和易错点，再把摘录做成复习卡。复习时按来源筛选，先回忆再翻面评分。<a href="guide.html#guide/mark">学习批注制卡</a> · <a href="guide.html#guide/wrong">打开错题本指南</a></p></details>
+<details><summary>在哪里下载可打印的真题 PDF 和 Anki 卡包？</summary><p>前往 <a href="https://chnragdoll.github.io/anki-pipeline/">Anki Pipeline 考研资料库</a>，按科目预览历年真题与答案详解，也可直接选取<a href="https://chnragdoll.github.io/anki-pipeline/catalog/workbooks/">打印做题本</a>或<a href="https://chnragdoll.github.io/anki-pipeline/catalog/anki/">Anki 卡包</a>。</p></details>
+</section>
 <section id="install"><small>个人免费使用</small><h2>下载与安装</h2>
 <nav class="file-links systems" aria-label="选择使用方式"><a href="#web">网页版</a><a href="#pwa">PWA</a><a href="#windows">Windows</a><a href="#mac">macOS</a><a href="#docker">Docker</a></nav>
 <aside class="offline-tip">
